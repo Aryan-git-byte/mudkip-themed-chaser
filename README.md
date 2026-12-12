@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/0a37408b-a7dc-4039-b3a5-be1bb6b6d9fd?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Mudkip Themed LED Chaser using NE555
 
 this is a cool mudkip themed led chaser built using a ne555 timer and cd4017 decade counter. the 555 is configured in astable mode to generate clock pulses, and the 4017 drives 10 leds one by one to create a smooth chasing effect.
